@@ -5,7 +5,7 @@
 <details>
   <summary>Semana 2</summary>
   
-  - [E1 - Plan de Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/An%C3%A1lisis-de-capacidad)
+  - [E1 - Plan de Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E1-%E2%80%90-An%C3%A1lisis-de-capacidad)
 </details>
 
 <details>
