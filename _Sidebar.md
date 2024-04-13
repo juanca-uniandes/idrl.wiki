@@ -5,9 +5,7 @@
 <details>
   <summary>Semana 2</summary>
   
-  - Análisis de rendimiento
-  - Tema 2
-  - Tema 3
+  - Análisis de capacidad
 </details>
 
 <details>
