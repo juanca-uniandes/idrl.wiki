@@ -6,3 +6,5 @@
 - Emerson Chaparro
 - Cristian Arias
 - Óscar Iván Manco
+
+### Equipo 23
