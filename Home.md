@@ -8,3 +8,5 @@
 - Óscar Iván Manco
 
 ### Equipo 23
+
+## [Video Presentación](https://youtu.be/2uAi79DnqWs)
