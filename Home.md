@@ -9,4 +9,6 @@
 
 ### Equipo 23
 
-## [Video Presentación](https://youtu.be/2uAi79DnqWs)
+## [Video Presentación Entrega 1](https://youtu.be/2uAi79DnqWs)
+
+## [Video Presentación Entrega 2](https://youtu.be/6XtcA8rMaYE)
