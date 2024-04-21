@@ -11,7 +11,7 @@
 <details>
   <summary>Semana 3</summary>
 
-  - [E2 - GX-Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E1-%E2%80%90-Plan-de-an%C3%A1lisis-de-capacidad)
+  - [E2 - GX-Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E2-%E2%80%90-GX%E2%80%90Ana%CC%81lisis-de-capacidad)
 </details>
 
 <details>
