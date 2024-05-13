@@ -26,6 +26,8 @@
 
 <details>
   <summary>Semana 6</summary>
+
+  - [E4 - G23 - Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E4-%E2%80%90-G23-%E2%80%90Ana%CC%81lisis-de-capacidad)
 </details>
 
 <details>
