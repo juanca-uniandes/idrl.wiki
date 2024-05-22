@@ -37,5 +37,5 @@
 <details>
   <summary>Semana 8</summary>
 
-  - [E5 - G23 - Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E5%E2%80%90Ana%CC%81lisis-de-capacidad)
+  - [E5 - G23 - Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E5-%E2%80%90-G23-%E2%80%90-An%C3%A1lisis-de-capacidad)
 </details>
